@@ -31,3 +31,4 @@ describe('Тестирование класса EBook', () => {
         assert.strictEqual(ebook.getFileName(), 'Дюна.pdf');
     });
 });
+   

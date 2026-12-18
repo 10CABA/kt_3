@@ -8,7 +8,7 @@ project/
 ├── script.js
 ├── script.test.js
 ├── package.json
-└── README.md
+└── README.md   
 
 # Практическое задание: классы и наследование в JavaScript
 
