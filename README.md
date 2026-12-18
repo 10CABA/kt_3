@@ -1,6 +1,6 @@
 # Структура проекта 
 
-
+ 
 project/
 ├── .github/
 │   └── workflows/
